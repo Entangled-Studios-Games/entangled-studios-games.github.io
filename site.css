@@ -109,3 +109,21 @@ button:hover{border-color:var(--accent)}
 footer .bar{font-size:13px}
 .hero .wrap{padding-top:64px}
 }
+
+#runtime{align-items:center;border-top:1px solid #d7d2cf}
+#runtime code{font:600 .96em Consolas,monospace}
+.runtime-shot{display:block;overflow:hidden;background:var(--ink);color:white;border-radius:5px;text-decoration:none}
+.runtime-shot img{width:100%;height:auto}
+.runtime-shot span{display:flex;gap:12px;align-items:center;padding:14px 20px;font-weight:600}
+.runtime-shot b{color:#ff755d}
+.runtime-shot small{margin-left:auto;color:#dfdfdf;font-weight:400}
+.runtime-shot:hover span{background:#b52813}
+.runtime-shot:hover b{color:white}
+.chapters:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.chapters button{color:#f5f1ed;border-color:#615d5b;font-size:15px;margin:0}
+.chapters button:hover,.chapters button[aria-current]{color:white;background:#ac2915;border-color:#ed4d33}
+dialog small{color:#cec9c6}
+@media(max-width:760px){.runtime-shot span{padding:12px;font-size:14px;gap:8px}
+.chapters:not([hidden]){gap:5px}
+.chapters button{font-size:13px;padding:7px 10px}
+dialog small{font-size:12px}}
