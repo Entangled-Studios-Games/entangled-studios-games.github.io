@@ -32,18 +32,18 @@
 <h2>Follow the player</h2>
 <p>With streaming enabled, call <code>SpawnNow()</code> to fill the starting area. As the player moves, the streamer loads nearby chunks and reuses props from the ones left behind.</p>
 <p>Burst compiles the spawn point checks to native code. Unity Jobs runs them in parallel. Object creation and Terrain updates stay on the main thread.</p>
-<a class="textlink" href="media/environment-spawner-2-manual.pdf?v=82f8e32451#page=32">Runtime API and streaming guide ↗</a></div>
+<a class="textlink" href="media/environment-spawner-2-manual.pdf?v=fd1a916963#page=32">Runtime API and streaming guide ↗</a></div>
 <a class="runtime-shot" href="media/environment-spawner-2.mp4?v=2aab862ed8#t=34" data-play="34">
 <img src="media/runtime.webp" width="1280" height="720" alt="Woodland Trail in a Windows player with a map of active chunks and counters for pooled props">
 <span><b aria-hidden="true">▶</b> Watch runtime streaming <small>at 0:34</small></span></a>
 </section>
 <section id="guides"><div class="wrap block split"><div><div class="eyebrow">Documentation &nbsp; / &nbsp; 2.0</div><h2>Your first forest</h2><p>Start with a fresh URP project. The reference setup uses Unity 6000.4.0f1 on Windows, URP 17.4.0, Unity UI 2.0.0 and Burst 1.8.28. Check Package Manager for Burst before importing.</p>
-<a class="button" href="media/environment-spawner-2-manual.pdf?v=82f8e32451">Open user manual <small>PDF · 37 pages</small> ↗</a></div>
+<a class="button" href="media/environment-spawner-2-manual.pdf?v=fd1a916963">Open user manual <small>PDF · 37 pages</small> ↗</a></div>
 <div><ol><li>After importing the package, select a Terrain. Open <b>Window → Entangled Studios → Environment Spawner → Start</b>.</li><li>Choose <b>Natural Forest</b>. For flat ground at height zero, enable <b>Dry terrain</b>.</li><li>Choose <b>Preview</b> to inspect placement. Adjust density and seed, then choose <b>Generate Environment</b>.</li><li>Select a prefab root and choose <b>Protect selected prefab</b> before moving it. Save the scene.</li></ol>
-<a class="textlink" href="media/environment-spawner-2-manual.pdf?v=82f8e32451#page=37">Moving from 1.x? Read the upgrade guide first ↗</a></div></div></section>
+<a class="textlink" href="media/environment-spawner-2-manual.pdf?v=fd1a916963#page=37">Moving from 1.x? Read the upgrade guide first ↗</a></div></div></section>
 <section id="terraflow"><div class="wrap block"><div class="eyebrow">Unity tools &nbsp; / &nbsp; In development</div><h2>TerraFlow</h2><p>Build the terrain beneath your scene. Preview a world, lock regions you want to preserve and regenerate the surrounding land. Stream terrain chunks around the viewer at runtime.</p><p>TerraFlow is a separate tool. Environment Spawner works independently.</p></div></section>
 <section id="support" class="wrap split block"><div><div class="eyebrow">Entangled Studios &nbsp; / &nbsp; Support</div><h2>Need a hand?</h2><p>Include the tool and Unity versions, render pipeline, steps to reproduce the issue and the first relevant Console message. Remove private paths or credentials.</p><a class="textlink" href="mailto:chrisloguedev@gmail.com">chrisloguedev@gmail.com ↗</a></div>
-<div><details><summary>Can I install 2.0 alongside 1.x?</summary><p>The versions share asset identifiers. Try 2.0 in a separate project. Back up existing work before following the <a href="media/environment-spawner-2-manual.pdf?v=82f8e32451#page=37">replacement instructions</a>.</p></details>
+<div><details><summary>Can I install 2.0 alongside 1.x?</summary><p>The versions share asset identifiers. Try 2.0 in a separate project. Back up existing work before following the <a href="media/environment-spawner-2-manual.pdf?v=fd1a916963#page=37">replacement instructions</a>.</p></details>
 <details><summary>Which render pipeline should I use?</summary><p>Use URP for all included scenes and materials. Built-in coverage is limited to editor tools and generated examples. HDRP is unverified.</p></details>
 <details><summary>Can I scatter onto a mesh?</summary><p>Yes. Use a static MeshFilter with prefab categories. A MeshCollider is optional. Native trees, terrain details and streaming require Terrain.</p></details>
 <details id="changes"><summary>What’s new in the 2.0 preview?</summary><p>Version 2.0 adds mesh biomes, regional regeneration, protected placements, path tools, Plant Studio, local atmosphere, a C# runtime API, Burst-compiled streaming jobs and three editable landscapes.</p></details></div></section>
