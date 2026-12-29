@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entangled Studios — Environment tools for Unity</title>
+<meta name="description" content="Explore Environment Spawner 2.0 and TerraFlow. See Unity scene captures, open the user manual or contact Entangled Studios for support.">
+<meta property="og:image" content="https://entangled-studios-games.github.io/media/share.png"><meta name="theme-color" content="#122c24">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="site.css"><script defer src="gallery.js"></script>
+</head><body>
+<header><div class="wrap bar"><a class="brand" href="#spawner"><img src="mark.svg" width="36" height="36" alt="">Entangled Studios</a><nav aria-label="Main"><a href="#gallery">Gallery</a><a href="#guides">Guides</a><a href="#terraflow">TerraFlow</a><a href="#support">Support</a></nav></div></header>
+<main>
+<section id="spawner" class="hero"><div class="wrap">
+<div class="eyebrow">Unity tools &nbsp; / &nbsp; Release preview</div>
+<h1>Environment<br>Spawner <em>2.0</em></h1>
+<p>Grow a forest, trace a fence along a ridge, then change the landscape without losing the details you placed.</p>
+<div class="actions"><a class="button" id="play" href="media/environment-spawner-2.mp4"><span aria-hidden="true">▶</span> Watch trailer <small>0:39</small></a><a class="link" href="#guides">Quick start ↓</a></div>
+<div class="caption">Woodland Trail &nbsp; / &nbsp; Unity URP</div>
+</div></section>
+<section id="gallery" class="wrap block"><div class="eyebrow">Environment Spawner &nbsp; / &nbsp; Scene gallery</div>
+<div class="row"><h2>From terrain to treeline</h2><div class="controls" hidden><button aria-label="Previous example" id="prev">←</button><button aria-label="Next example" id="next">→</button></div></div>
+<figure><img id="scene" src="media/alpine.webp" width="1920" height="1080" alt="Snow-capped peaks and pines above a timber fence in Alpine Valley"><figcaption aria-live="polite"><b id="sceneTitle">Alpine Valley</b><span id="description">Eleven linked fence sections stay in place when the 663 generated prefabs change.</span></figcaption></figure>
+<div class="thumbs" aria-label="Choose a scene">
+<a href="media/alpine.webp" aria-current="true" data-detail="Eleven linked fence sections stay in place when the 663 generated prefabs change."><img src="media/alpine.webp" alt="Snow-capped peaks and pines above a timber fence in Alpine Valley">Alpine Valley</a>
+<a href="media/wetland.webp" data-detail="Use height and water rules to separate reeds at the shore from willows on higher ground."><img src="media/wetland.webp" alt="A stream lined with reeds and willows">Wetland Channel</a>
+<a href="media/woodland.webp" data-detail="An exclusion spline keeps the trail clear through a woodland of 1,070 generated prefabs."><img src="media/woodland.webp" alt="A winding trail under orange autumn leaves">Woodland Trail</a>
+<a href="media/biomes.webp" data-detail="Assign different mixes of plants to two submeshes on one surface."><img src="media/biomes.webp" alt="Pines and deciduous trees on two sides of a sample mesh">Mesh biomes</a>
+<a href="media/paths.webp" data-detail="Stretch 14 rail sections along a curve and repeat 21 rocks at fixed spacing."><img src="media/paths.webp" alt="A fence following the boundary between two grass colors">Path tools</a>
+<a href="media/lod.webp" data-detail="Compare three levels of detail for one tree. Wind animates the two closer meshes."><img src="media/lod.webp" alt="Three levels of detail on a broadleaf tree">Plant Studio</a>
+</div><small class="note">Unity captures from the 2.0 preview. Some demo textures were created with AI assistance.</small>
+</section>
+<section id="guides"><div class="wrap block split"><div><div class="eyebrow">Documentation &nbsp; / &nbsp; 2.0</div><h2>Your first forest</h2><p>Start with a fresh URP project. The reference setup uses Unity 6000.4.0f1 on Windows, URP 17.4.0 and Unity UI 2.0.0.</p>
+<a class="button" href="media/environment-spawner-2-manual.pdf">Open user manual <small>PDF · 37 pages</small> ↗</a></div>
+<div><ol><li>After importing the package, select a Terrain. Open <b>Window → Entangled Studios → Environment Spawner → Start</b>.</li><li>Choose <b>Natural Forest</b>. For flat ground at height zero, enable <b>Dry terrain</b>.</li><li>Choose <b>Preview</b> to inspect placement. Adjust density and seed, then choose <b>Generate Environment</b>.</li><li>Select a prefab root and choose <b>Protect selected prefab</b> before moving it. Save the scene.</li></ol>
+<a class="textlink" href="media/environment-spawner-2-manual.pdf#page=37">Moving from 1.x? Read the upgrade guide first ↗</a></div></div></section>
+<section id="terraflow"><div class="wrap block"><div class="eyebrow">Unity tools &nbsp; / &nbsp; In development</div><h2>TerraFlow</h2><p>Build the terrain beneath your scene. Preview a world, lock regions you want to preserve and regenerate the surrounding land. Stream terrain chunks around the viewer at runtime.</p><p>TerraFlow is a separate tool. Environment Spawner works independently.</p></div></section>
+<section id="support" class="wrap split block"><div><div class="eyebrow">Entangled Studios &nbsp; / &nbsp; Support</div><h2>Need a hand?</h2><p>Include the tool and Unity versions, render pipeline, steps to reproduce the issue and the first relevant Console message. Remove private paths or credentials.</p><a class="textlink" href="mailto:chrisloguedev@gmail.com">chrisloguedev@gmail.com ↗</a></div>
+<div><details><summary>Can I install 2.0 alongside 1.x?</summary><p>The versions share asset identifiers. Try 2.0 in a separate project. Back up existing work before following the <a href="media/environment-spawner-2-manual.pdf#page=37">replacement instructions</a>.</p></details>
+<details><summary>Which render pipeline should I use?</summary><p>Use URP for all included scenes and materials. Built-in coverage is limited to editor tools and generated examples. HDRP is unverified.</p></details>
+<details><summary>Can I scatter onto a mesh?</summary><p>Yes. Use a static MeshFilter with prefab categories. A MeshCollider is optional. Native trees, terrain details and streaming require Terrain.</p></details>
+<details id="changes"><summary>What’s new in the 2.0 preview?</summary><p>Version 2.0 adds mesh biomes, regional regeneration, protected placements, path tools, Plant Studio, local atmosphere, streaming tools and three editable landscapes.</p></details></div></section>
+</main><footer><div class="wrap bar">© Entangled Studios <a href="#spawner">Back to top ↑</a></div></footer>
+<dialog aria-label="Environment Spawner 2.0 trailer"><form method="dialog"><button aria-label="Close video">Close ×</button></form><video controls playsinline preload="none" poster="media/woodland.webp" aria-label="Silent trailer with on-screen feature descriptions" src="media/environment-spawner-2.mp4"></video><small>Silent preview · Windows player and Unity editor captures</small></dialog>
+</body></html>
